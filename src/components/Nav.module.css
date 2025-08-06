@@ -1,0 +1,16 @@
+nav{
+ margin-top: 10px;
+}
+ul{
+  display: flex;
+}
+ul li{
+  all: unset;
+  margin-left: 50px;
+}
+.link{
+font-family: "Open Sans", sans-serif;
+text-decoration: none;
+font-weight: 500;
+color: #172b4d;
+}

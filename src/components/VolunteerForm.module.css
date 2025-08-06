@@ -1,0 +1,83 @@
+.heading {
+  height: 70px;
+  width: 100%;
+  background-color: #03045e;
+  border-top-left-radius: 1.4rem;
+  border-top-right-radius: 1.4rem;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+}
+.loginBox {
+  border: 2px solid black;
+  height: 600px;
+  width: 400px;
+  border-radius: 1.5rem;
+  background-color: #f4f5f7;
+}
+form {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.input {
+  all: unset;
+  height: 30px;
+  width: 320px;
+  border-radius: 40px;
+  padding: 10px;
+  background-color: #ffffff;
+  border: 1px solid #172b4d;
+  color: #172b4d;
+  margin: 10px 0px 0px 0px;
+  transform: scale(1);
+  transition: all 0.2s;
+}
+.input:hover {
+  border: 1px solid #375183;
+  transform: scale(1.05);
+}
+.input:focus {
+  border: 2.4px solid navy;
+}
+.kgBtn {
+  all: unset;
+  height: 40px;
+  width: 337px;
+  border-radius: 29px !important;
+  margin-top: 25px;
+  background-color: #03045e;
+  color: #ffffff;
+  text-align: center;
+}
+.invalidinput {
+  color: #de350b;
+  font-size: small;
+  margin-right: 200px;
+  transition: all 0.2s ease;
+}
+.invalidinput2 {
+  margin-right: 48px;
+}
+.eyeIcon{
+  position: absolute;
+  font-size:1.3rem;
+  right: 40%;
+  margin-top: 15px;
+  cursor: pointer;
+}
+.eyeIcon2{
+  position: absolute;
+  font-size:1.3rem;
+  right: 40%;
+  
+  cursor: pointer;
+}
+.content{
+  height: 620px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

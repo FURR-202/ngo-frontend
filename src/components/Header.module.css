@@ -1,0 +1,15 @@
+header{
+  height: 80px;
+  width: 100vw;
+  padding: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h2{
+  font-family:"Playfair Display", serif;
+  font-weight: 800;
+  font-style: italic;
+  color: #172b4d;
+  margin-left: 90px;
+}

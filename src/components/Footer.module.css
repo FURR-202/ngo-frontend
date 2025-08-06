@@ -1,0 +1,7 @@
+footer{
+  height: 300px;
+  flex-direction: column;
+}
+footer h5{
+  margin-left: 50px;
+}
